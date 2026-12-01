@@ -56,3 +56,10 @@ Pick a number and follow the prompts (target, ports, wordlist path, etc.).
 - Password Checker / Web Discovery / Network Info: results are printed to the terminal only.
 - File Organizer: creates subfolders (Images, Videos, ...) and moves files into them.
 
+### kholasa b darija
+
+- 1 b7al nmap t3tiha ip w port w tchof wach ma7lol wla la
+- 2 kat9olk wach password dyalk mzyan wla la
+- 3 b7al feroxbuster kat3tiha domin w worlist
+- 4 kat3tik info 3la network dyalk
+- 5 kt3adal lik file
